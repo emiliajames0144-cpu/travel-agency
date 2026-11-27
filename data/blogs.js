@@ -1,6 +1,155 @@
 /* One source of truth for the Serein blog. Images are selected from the approved existing photo library. */
 window.SEREIN_BLOGS = [
   {
+    "slug": "the-geometry-of-the-tidal-marsh-tracing-coastal-wetlands",
+    "title": "The Geometry of the Tidal Marsh: Tracing Coastal Wetlands",
+    "subtitle": "Navigating the quiet channels, reed beds, and shifting mudflats where land meets sea on foot and by skiff.",
+    "category": "Coastlines",
+    "tags": [
+      "Coastal wetlands",
+      "Slow travel",
+      "Tidal ecology",
+      "Walking routes",
+      "Quiet landscapes"
+    ],
+    "author": "Serein Editorial",
+    "publishDate": "2026-11-27",
+    "readTime": "5 min read",
+    "heroImage": {
+      "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=78&fm=webp",
+      "alt": "A broad landscape under changing weather"
+    },
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=78&fm=webp",
+        "alt": "A wide open mountain landscape beneath changing clouds",
+        "caption": "A wide open mountain landscape beneath changing clouds, where distant horizons invite unhurried observation."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=78&fm=webp",
+        "alt": "A bright sea cove seen from above",
+        "caption": "A bright sea cove seen from above, marking the transition from rugged upland to open coastal water."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Along the margins where upland freshwaters meet the push and pull of the ocean, a different kind of coastal geography unfolds. Far from dramatic headlands and crowded beaches, tidal marshes offer an expansive stillness. Here, the landscape is defined by the geometry of winding creeks, cordgrass plains, and mudflats that reshape themselves twice daily. To travel through these wetlands is to learn a slower, more attentive pace, tuned entirely to the rhythm of the tide."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "the-geometry-of-the-tidal-marsh-tracing-coastal-wetlands-reading-the-edge-of-the-land",
+        "title": "Reading the Edge of the Land"
+      },
+      {
+        "type": "paragraph",
+        "text": "The transition from terra firma to coastal wetland is rarely abrupt. Instead, it is negotiated through a gradual softening of the terrain, where solid soil gives way to saturated peat and dense stands of salt-tolerant vegetation. Walking these perimeters requires footwear with reliable ankle support and a willingness to accept damp conditions as part of the terrain. The paths here are often ancient tracks used by local fishermen and wildfowl observers, tracing the natural contours left behind by centuries of sediment accumulation."
+      },
+      {
+        "type": "paragraph",
+        "text": "As you move further into the marsh, the sense of scale shifts. Horizon lines expand dramatically, uninterrupted by trees or buildings. The primary markers of space are the winding creeks that drain the marsh at low tide, carving intricate dendritic patterns into the mud. Understanding this topography means recognizing that the landscape you walk upon in the morning may be completely submerged by afternoon, making a reliable tide table and a basic understanding of local water movement essential prerequisites for any exploration."
+      },
+      {
+        "type": "image",
+        "imageIndex": 0
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "the-geometry-of-the-tidal-marsh-tracing-coastal-wetlands-the-anatomy-of-a-tidal-creek",
+        "title": "The Anatomy of a Tidal Creek"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tidal creeks are the circulatory system of the marsh, bringing nutrient-rich seawater deep inland on the flood and draining the vast interior on the ebb. Exploring these waterways by shallow-draft boat or kayak provides a perspective entirely hidden from the shore. From the water level, the high banks of the marsh walls isolate you from the surrounding countryside, creating momentary corridors of absolute quiet where the only sound is the rhythmic drip of a paddle and the rustle of wind through the reeds."
+      },
+      {
+        "type": "paragraph",
+        "text": "Navigating these channels demands careful attention to current and timing. Entering a creek too late in the flood tide can leave you stranded as the water abruptly recedes, while battling an outgoing spring tide requires strenuous effort. The most rewarding journeys are planned to coincide with the slack water period just before the turn, allowing for unhurried observation of wading birds, crabs, and the intricate root systems exposed along the eroding banks."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "the-geometry-of-the-tidal-marsh-tracing-coastal-wetlands-flora-of-the-salt-fringe",
+        "title": "Flora of the Salt Fringe"
+      },
+      {
+        "type": "paragraph",
+        "text": "Survival in the tidal marsh requires specialized adaptations. The plants that dominate these landscapes—such as cordgrass, glasswort, and sea lavender—must endure high salinity levels, daily inundation by saltwater, and shifting oxygen levels in the soil. Despite these harsh constraints, the vegetation creates a rich tapestry of green, gold, and russet hues that shift subtly with the changing seasons, glowing especially bright in the low, angled light of late autumn."
+      },
+      {
+        "type": "paragraph",
+        "text": "Walking softly through these plant communities reveals complex micro-habitats. The dense root mats beneath the surface stabilize the mud, acting as a crucial buffer against coastal storms while filtering runoff from the interior. Touching the succulent leaves of glasswort or observing the pale plumes of reed grass offers a tactile connection to an ecosystem that operates entirely outside the manicured logic of traditional gardens."
+      },
+      {
+        "type": "practical",
+        "title": "Essential Gear for Wetland Journeys",
+        "items": [
+          {
+            "label": "Footwear",
+            "value": "Waterproof, high-top hiking boots or dedicated muck boots with aggressive tread."
+          },
+          {
+            "label": "Navigation",
+            "value": "Waterproof map case, compass, and verified local tide tables."
+          },
+          {
+            "label": "Layering",
+            "value": "Windproof outer shell, as coastal marshes offer little shelter from sea breezes."
+          },
+          {
+            "label": "Protection",
+            "value": "Wide-brimmed hat, polarized sunglasses, and insect repellent suited for brackish wetlands."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "imageIndex": 1
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "the-geometry-of-the-tidal-marsh-tracing-coastal-wetlands-the-avian-rhythm-of-the-wetlands",
+        "title": "The Avian Rhythm of the Wetlands"
+      },
+      {
+        "type": "paragraph",
+        "text": "For the traveler who values observation over destination, tidal marshes are among the most rewarding environments on earth. They serve as critical stopovers along major migratory flyways, hosting vast flocks of shorebirds, egrets, herons, and raptors. Because the flat terrain offers little cover, birds are often visible from great distances, their movements dictated by the exposure of the mudflats below."
+      },
+      {
+        "type": "paragraph",
+        "text": "At low tide, the flats become a bustling feeding ground, while high tide pushes the avian population up onto the marsh fringes and barrier islands. Sitting quietly on a raised dike or elevated bank with a pair of compact binoculars offers an intimate look at this daily migration. The sheer volume of life concentrated in these shallow waters stands in stark contrast to the apparent emptiness of the open horizon."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "the-geometry-of-the-tidal-marsh-tracing-coastal-wetlands-navigating-the-mud-and-memory",
+        "title": "Navigating the Mud and Memory"
+      },
+      {
+        "type": "paragraph",
+        "text": "To travel through a coastal marsh is to engage with a landscape that resists permanent human modification. Dikes, old salt-pans, and abandoned wooden boardwalks remind us of past attempts to farm, graze, or harvest the edges of the sea, yet the tides consistently reclaim what is theirs. Walking these historic routes offers a tangible sense of continuity, connecting contemporary visitors to generations of coastal dwellers who understood that survival here meant adapting to the water rather than fighting it."
+      },
+      {
+        "type": "paragraph",
+        "text": "When planning a walk in these regions, consult local harbor masters or nature reserve wardens regarding seasonal trail closures and nesting protections. Many marsh areas restrict access during critical breeding periods to protect ground-nesting birds. Respecting these boundaries ensures that the quiet integrity of the wetland remains undisturbed for future travelers seeking refuge in its open spaces."
+      },
+      {
+        "type": "conclusion",
+        "title": "The Last Light on the Reed Beds",
+        "text": "As day yields to evening, the tidal marsh undergoes its most serene transformation. The sounds of distant traffic fade entirely, replaced by the rising call of curlews and the gentle lapping of the returning tide against the muddy banks. Standing at the edge of the water as the fading sun turns the channels to liquid amber, you realize the true value of these quiet margins. They ask nothing of the traveler except presence, leaving a lasting imprint of space, silence, and unhurried time."
+      }
+    ],
+    "relatedPosts": [
+      "the-measured-rhythm-of-island-footpaths",
+      "the-grammar-of-coastal-paths",
+      "the-geometry-of-coastal-walls"
+    ],
+    "automationDate": "2026-11-27"
+  },
+  {
     "slug": "the-measured-rhythm-of-inland-valleys",
     "title": "The Measured Rhythm of Inland Valleys",
     "subtitle": "A slower approach to traversing interior landscapes and finding clarity in quiet terrain",
