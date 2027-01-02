@@ -1,6 +1,155 @@
 /* One source of truth for the Serein blog. Images are selected from the approved existing photo library. */
 window.SEREIN_BLOGS = [
   {
+    "slug": "the-geometry-of-the-tidal-estuary",
+    "title": "The Geometry of the Tidal Estuary",
+    "subtitle": "Navigating the shifting channels and mudflats of protected coastal waters",
+    "category": "Coastlines",
+    "tags": [
+      "Coastal journeys",
+      "Tidal waters",
+      "Slow travel",
+      "Natural navigation",
+      "Estuary ecology"
+    ],
+    "author": "Serein Editorial",
+    "publishDate": "2027-01-02",
+    "readTime": "5 min read",
+    "heroImage": {
+      "src": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=78&fm=webp",
+      "alt": "A bright sea cove seen from above"
+    },
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=82&fm=webp",
+        "alt": "A wide landscape beneath the changing light of the season",
+        "caption": "A wide landscape beneath the changing light of the season, where water and sky meet along the protected coast."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=78&fm=webp",
+        "alt": "Soft evening light over a quiet landscape",
+        "caption": "Soft evening light over a quiet landscape, mirroring the calm transition of the evening across the northern waters."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Along the margins where freshwater meets the open sea, the landscape is defined not by permanent boundaries, but by the relentless rhythm of the tide. Estuaries present a dynamic geography that requires a different kind of attention from the traveler. Here, paths appear and vanish within a matter of hours, and the horizon shifts as water recedes to expose vast expanses of ribbed sand and saltmarsh. Understanding this environment means learning to read the subtle indicators of water movement, wind, and topography, turning a simple coastal walk into an exercise in deep observation."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "the-geometry-of-the-tidal-estuary-reading-the-water-marks",
+        "title": "Reading the Water Marks"
+      },
+      {
+        "type": "paragraph",
+        "text": "The first step in understanding an estuary is learning to recognize the visual cues left behind by the previous tide. High-water marks, composed of delicate lines of dried kelp, driftwood, and fine shell fragments, map the absolute limit of the previous surge. Observing these markers along pilings, seawalls, and marsh grass stems provides an immediate, reliable scale for how high the upcoming water is likely to climb."
+      },
+      {
+        "type": "paragraph",
+        "text": "Beyond the wrack lines, the surface texture of the water itself tells a story of submerged topography. Smooth slicks often indicate deep channels where the current flows uninterrupted, while disturbed, rippling patches reveal shallow sandbars and submerged gravel beds just beneath the surface. Pausing for even ten minutes to watch the drift of floating debris offers a masterclass in reading invisible currents."
+      },
+      {
+        "type": "image",
+        "imageIndex": 0
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "the-geometry-of-the-tidal-estuary-the-anatomy-of-saltmarshes",
+        "title": "The Anatomy of Saltmarshes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Saltmarshes act as the vital sponges of the estuary, absorbing the kinetic energy of storms and filtering runoff before it reaches the open sea. Walking these fragile ecosystems requires a light footstep and an appreciation for botanical zoning. Hardier cordgrass dominates the lower, water-logged fringes, while sea lavender and succulent samphire claim the higher, drier banks that are only submerged during the highest spring tides."
+      },
+      {
+        "type": "paragraph",
+        "text": "Navigating these marshlands means keeping strictly to elevated earthen dikes and established raised paths to protect the delicate root systems that hold the mudbanks together. The soil here is remarkably soft and deceptive; what appears to be firm ground can quickly transition into deep, anaerobic silt. Respecting these boundaries ensures the ecosystem remains undisturbed for the migratory birds that rely on its shelter."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "the-geometry-of-the-tidal-estuary-timing-the-passage",
+        "title": "Timing the Passage"
+      },
+      {
+        "type": "paragraph",
+        "text": "A successful journey through an estuary network relies entirely on synchronization with the lunar clock. Attempting to cross tidal flats or minor channels on a rising tide is not only exhausting but potentially hazardous, as secondary guts fill rapidly from behind, cutting off escape routes to higher ground. The golden rule of tidal travel is to commence exploration immediately following high water, allowing the outgoing ebb to guide your route across newly exposed sandbars."
+      },
+      {
+        "type": "paragraph",
+        "text": "Local tide tables provide the mathematical framework, but wind direction and atmospheric pressure can alter the timing significantly. A persistent onshore gale can push water higher and faster than predicted, while a strong offshore blow can empty channels prematurely. Always verify local conditions with harbormasters or experienced residents before venturing onto extensive intertidal flats."
+      },
+      {
+        "type": "practical",
+        "title": "Essential Estuary Field Notes",
+        "items": [
+          {
+            "label": "Tide Verification",
+            "value": "Always consult official local tide charts and cross-reference with harbor authorities for wind-driven surges."
+          },
+          {
+            "label": "Footwear Selection",
+            "value": "Choose sturdy, drainable footwear with ankle support to navigate sucking mud and uneven shell beds."
+          },
+          {
+            "label": "Route Planning",
+            "value": "Identify at least two high-ground escape routes before venturing onto intertidal flats or sandspits."
+          },
+          {
+            "label": "Weather Awareness",
+            "value": "Monitor barometric pressure changes; sudden drops can accelerate incoming tides and obscure visibility."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "imageIndex": 1
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "the-geometry-of-the-tidal-estuary-avian-navigation-and-behavioral-cues",
+        "title": "Avian Navigation and Behavioral Cues"
+      },
+      {
+        "type": "paragraph",
+        "text": "Long before human mariners mapped the channels, shorebirds used the shifting geography of the estuary to feed and roost. Curlews, godwits, and oystercatchers possess an innate understanding of the bathymetry, reading the exposed mud for worms, crabs, and bivalves. Watching their feeding patterns offers a reliable indicator of water recession; as birds follow the retreating water line down the mudflats, it is safe to follow their general trajectory."
+      },
+      {
+        "type": "paragraph",
+        "text": "Conversely, when flocks suddenly take flight en masse and relocate to high-tide roosts on the upper embankments, it serves as an unmistakable warning that the water has turned and is rushing back in. Tuning into these behavioral shifts transforms wildlife observation into an essential safety tool for the coastal explorer."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "the-geometry-of-the-tidal-estuary-the-palette-of-the-low-water-horizon",
+        "title": "The Palette of the Low-Water Horizon"
+      },
+      {
+        "type": "paragraph",
+        "text": "When the tide reaches its lowest ebb, the estuary reveals its most striking aesthetic transformation. The water retracts into narrow, winding ribbons of slate-blue, leaving behind vast plains of ribbed silt that catch the pale light of the sky like polished metal. The color palette shifts from deep indigo and emerald greens to muted ochres, charcoal greys, and the chalky white of sun-bleached shells."
+      },
+      {
+        "type": "paragraph",
+        "text": "This is the moment of maximum stillness in the estuarine cycle. The sound of rushing water subsides into a quiet hush, broken only by the distant call of gulls and the gentle bubbling of trapped air escaping from the drying mud. Walking along these temporary pathways offers a rare sense of spaciousness, a landscape that exists for only a few hours before the sea reclaims its territory."
+      },
+      {
+        "type": "conclusion",
+        "title": "Embracing the Temporary Landscape",
+        "text": "To travel through an estuary is to accept the transient nature of the landscape. Unlike mountain ranges or ancient forests that stand immutable against the decades, the coastal marsh and tidal flat rewrite themselves twice a day. By slowing down, respecting the authority of the water, and tuning our movements to the lunar cycle, we learn to appreciate a world that refuses to stand still, offering a fresh perspective with every turn of the tide."
+      }
+    ],
+    "relatedPosts": [
+      "the-measured-rhythm-of-the-northern-fjords",
+      "the-measured-rhythm-of-the-shifting-tides",
+      "the-measured-rhythm-of-the-southern-shore"
+    ],
+    "automationDate": "2027-01-02"
+  },
+  {
     "slug": "the-geometry-of-the-stone-pathway-tracing-rural-highland-traditions",
     "title": "The Geometry of the Stone Pathway: Tracing Rural Highland Traditions",
     "subtitle": "An observant journey through historic footpaths, dry-stone walls, and the slow art of walking across elevated agrarian terrain.",
